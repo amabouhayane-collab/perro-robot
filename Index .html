@@ -1,0 +1,357 @@
+```html
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perro Robot Acrobático 360° | Todomanía España</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #090d16;
+            color: #f8fafc;
+            margin: 0;
+            padding: 0;
+        }
+        .gradient-gold {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #d97706 100%);
+        }
+        .gradient-blue {
+            background: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%);
+        }
+        .glass-card {
+            background: rgba(15, 23, 42, 0.88);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-400 selection:text-slate-900">
+
+<div id="todomania-lp" class="min-h-screen bg-[#090d16] text-slate-50">
+
+<!-- Barra superior -->
+<div class="bg-amber-500 text-slate-950 text-center py-2 px-3 text-xs sm:text-sm font-extrabold tracking-wide sticky top-0 z-50 shadow-md">
+    🚚 ENVÍO GRATIS 24-48H A TODA ESPAÑA • 💶 PAGO CONTRA REEMBOLSO
+</div>
+
+<!-- Header -->
+<header class="border-b border-slate-800/80 bg-[#090d16]/95 py-3.5 px-4">
+    <div class="max-w-5xl mx-auto flex items-center justify-between">
+        <div class="flex items-center gap-2">
+            <span class="text-xl font-black tracking-tight text-white">TODO<span class="text-amber-400">MANÍA</span></span>
+            <span class="text-[11px] bg-slate-800 text-slate-300 px-2 py-0.5 rounded-full font-semibold">España</span>
+        </div>
+        <a href="#pedido" class="gradient-gold text-slate-950 font-extrabold text-xs sm:text-sm px-4 py-2 rounded-full shadow-lg hover:scale-105 transition no-underline">
+            Pedir Ahora →
+        </a>
+    </div>
+</header>
+
+<main class="max-w-5xl mx-auto px-4 py-6 sm:py-12 space-y-16 sm:space-y-24">
+
+    <!-- SECCIÓN 1 (Foto 1) -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10 items-center">
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-700/60 bg-slate-900 aspect-square max-h-[500px] mx-auto w-full">
+            <img src="1797286317044.jpg" alt="Robot Perro Acrobático 360" class="w-full h-full object-cover">
+            <div class="absolute top-3 left-3 bg-slate-950/85 backdrop-blur-md text-sky-400 text-xs font-extrabold px-3 py-1.5 rounded-full border border-sky-400/30">
+                🔥 El Juguete Favorito del Año
+            </div>
+        </div>
+
+        <div class="space-y-4 sm:space-y-5">
+            <span class="inline-block bg-amber-400/15 text-amber-300 border border-amber-400/30 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                Mascota Interactiva del Futuro
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-black leading-tight text-white">
+                ¡No necesitas un perro de verdad en casa!
+            </h1>
+            <h2 class="text-lg sm:text-xl font-bold text-amber-400">
+                El perro robot acrobático 360°: diversión sin paseos ni desorden.
+            </h2>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Equipado con <strong>8 ruedas omnidireccionales (4 por lado)</strong>, ojos LED luminosos y batería recargable de larga duración. Se desliza y realiza acrobacias increíbles por toda la casa mientras los niños lo controlan fácilmente.
+            </p>
+            <div class="grid grid-cols-2 gap-2.5 text-xs font-semibold text-slate-200 pt-1">
+                <div class="bg-slate-900/90 border border-slate-800 p-2.5 rounded-xl">🔄 Giros 360° extremos</div>
+                <div class="bg-slate-900/90 border border-slate-800 p-2.5 rounded-xl">🔋 Batería recargable</div>
+                <div class="bg-slate-900/90 border border-slate-800 p-2.5 rounded-xl">🎵 Música y luces LED</div>
+                <div class="bg-slate-900/90 border border-slate-800 p-2.5 rounded-xl">🎮 Mando y gestos</div>
+            </div>
+            <div class="pt-2">
+                <a href="#pedido" class="block sm:inline-block gradient-gold text-slate-950 font-black text-base sm:text-lg px-8 py-4 rounded-2xl shadow-xl hover:brightness-110 transition text-center no-underline">
+                    ¡QUIERO EL MÍO CONTRA REEMBOLSO! 👉
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 2 (Foto 2) -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10 items-center">
+        <div class="space-y-4 sm:space-y-5 order-2 md:order-1">
+            <span class="inline-block bg-sky-400/15 text-sky-300 border border-sky-400/30 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                Control Total y Gestual
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-black leading-tight text-white">
+                ¡La élite del entretenimiento en tus manos!
+            </h2>
+            <h3 class="text-lg font-bold text-sky-400">
+                Maniobra con pulsera inteligente o mando a distancia.
+            </h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Gracias a su <strong>pulsera de control gestual en la muñeca</strong> y su mando inalámbrico incluidos, basta un simple gesto de la mano para dirigir al perro robot, hacer giros de 360° sin límites y activar su ambiente musical y luces.
+            </p>
+            <div class="pt-2">
+                <a href="#pedido" class="block sm:inline-block gradient-blue text-slate-950 font-black text-base px-8 py-4 rounded-2xl shadow-lg hover:brightness-110 transition text-center no-underline">
+                    PEDIR CON ENVÍO GRATIS 1-2 DÍAS →
+                </a>
+            </div>
+        </div>
+
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-700/60 bg-slate-900 aspect-square max-h-[500px] mx-auto w-full order-1 md:order-2">
+            <img src="1797287036375.jpg" alt="Perro robot control por gestos y pulsera" class="w-full h-full object-cover">
+            <div class="absolute top-3 right-3 bg-slate-950/85 backdrop-blur-md text-amber-400 text-xs font-extrabold px-3 py-1.5 rounded-full border border-amber-400/30">
+                ⚡ Acrobacias Asombrosas
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3 (Foto 3) -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10 items-center">
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-700/60 bg-slate-900 aspect-square max-h-[500px] mx-auto w-full">
+            <img src="1797287115234.jpg" alt="Perro Robot Inteligente Top Ventas en España" class="w-full h-full object-cover">
+            <div class="absolute top-3 left-3 bg-slate-950/85 backdrop-blur-md text-amber-400 text-xs font-extrabold px-3 py-1.5 rounded-full border border-amber-400/30">
+                🇪🇸 Top Ventas en España
+            </div>
+        </div>
+
+        <div class="space-y-4 sm:space-y-5">
+            <span class="inline-block bg-emerald-400/15 text-emerald-300 border border-emerald-400/30 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                Diseño Todoterreno 8x8
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-black leading-tight text-white">
+                Perro Robot Inteligente Multifuncional
+            </h2>
+            <h3 class="text-lg font-bold text-amber-400">
+                Supera obstáculos, derrapa y baila al ritmo de la música.
+            </h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Sus brazos articulados con <strong>8 ruedas de alto agarre</strong> le permiten subir pequeños escalones, girar sobre sí mismo en cualquier superficie (parqué, alfombra o terraza) y hacer demostraciones automáticas con luces LED brillantes.
+            </p>
+            <div class="pt-2">
+                <a href="#pedido" class="block sm:inline-block gradient-gold text-slate-950 font-black text-base px-8 py-4 rounded-2xl shadow-lg hover:brightness-110 transition text-center no-underline">
+                    COMPRAR AHORA • PAGAS AL RECIBIR 👉
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4 (Foto 4) -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10 items-center">
+        <div class="space-y-4 sm:space-y-5 order-2 md:order-1">
+            <span class="inline-block bg-purple-400/15 text-purple-300 border border-purple-400/30 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                Pack Completo Listo para Jugar
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-black leading-tight text-white">
+                Medidas exactas y todo lo que incluye la caja
+            </h2>
+            <h3 class="text-lg font-bold text-sky-400">
+                Tamaño ideal (25 cm × 17 cm × 16 cm) con accesorios incluidos.
+            </h3>
+            <ul class="space-y-2 text-slate-300 text-sm sm:text-base">
+                <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> 1× Perro Robot Acrobático de 8 Ruedas (25 × 17 × 16 cm)</li>
+                <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> 1× Mando de control remoto inalámbrico (11 × 8,5 cm)</li>
+                <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> 1× Pulsera inteligente de control por gestos</li>
+                <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Baterías recargables de alta capacidad + cable USB + destornillador</li>
+            </ul>
+            <div class="pt-2">
+                <a href="#pedido" class="block sm:inline-block gradient-blue text-slate-950 font-black text-base px-8 py-4 rounded-2xl shadow-lg hover:brightness-110 transition text-center no-underline">
+                    RESERVAR MI PACK CON ENVÍO GRATIS →
+                </a>
+            </div>
+        </div>
+
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-700/60 bg-slate-900 aspect-square max-h-[500px] mx-auto w-full order-1 md:order-2">
+            <img src="1797287838247.jpg" alt="Medidas y accesorios del Perro Robot" class="w-full h-full object-cover">
+            <div class="absolute bottom-3 left-3 bg-slate-950/85 backdrop-blur-md text-purple-300 text-xs font-extrabold px-3 py-1.5 rounded-full border border-purple-400/30">
+                📦 Incluye Baterías y Cable USB
+            </div>
+        </div>
+    </section>
+
+    <!-- OPINIONES DE CLIENTES EN ESPAÑA -->
+    <section class="space-y-6">
+        <div class="text-center space-y-2">
+            <span class="text-amber-400 font-extrabold text-xs uppercase tracking-widest">★★★★★ 4.9/5 Valoración Media</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-white">Lo que dicen nuestros clientes en España</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="glass-card rounded-2xl p-5 space-y-2">
+                <div class="flex items-center justify-between">
+                    <span class="font-bold text-sm text-white">Laura Martínez • Madrid</span>
+                    <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p class="text-xs text-emerald-400 font-semibold">✓ Compra verificada en Todomanía</p>
+                <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                    "Lo pedí en Todomanía para el cumpleaños de mi hijo y llegó en menos de 24h con transporte gratuito. Los giros de 360° y la pulsera por gestos son una pasada."
+                </p>
+            </div>
+            <div class="glass-card rounded-2xl p-5 space-y-2">
+                <div class="flex items-center justify-between">
+                    <span class="font-bold text-sm text-white">Javier Ruiz • Valencia</span>
+                    <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p class="text-xs text-emerald-400 font-semibold">✓ Compra verificada en Todomanía</p>
+                <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                    "Me dio mucha confianza poder pagar contra reembolso al repartidor. Muy buena atención, transporte gratuito en 24-48 horas y el robot tiene muchísima fuerza."
+                </p>
+            </div>
+            <div class="glass-card rounded-2xl p-5 space-y-2">
+                <div class="flex items-center justify-between">
+                    <span class="font-bold text-sm text-white">Elena Navarro • Sevilla</span>
+                    <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p class="text-xs text-emerald-400 font-semibold">✓ Compra verificada en Todomanía</p>
+                <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                    "Mis dos hijos llevan toda la semana jugando con él por todo el salón. Pedido súper fácil en Todomanía, transporte gratuito y entrega puntual."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULARIO DE PEDIDO INTEGRADO -->
+    <section id="pedido" class="max-w-xl mx-auto glass-card rounded-3xl p-6 sm:p-10 border-2 border-amber-400/50 space-y-6 shadow-2xl">
+        <div class="text-center space-y-2">
+            <div class="inline-flex items-center gap-2 bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-extrabold px-3.5 py-1 rounded-full uppercase tracking-wider">
+                <span>🇪🇸</span> Envío Gratis 24-48h • Pago Contra Reembolso
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-black text-white">
+                Completa tus datos de envío
+            </h2>
+            <p class="text-slate-300 text-xs sm:text-sm">
+                No pagas nada ahora. Pagas en efectivo al repartidor al recibir el paquete.
+            </p>
+        </div>
+
+        <form id="cod-order-form" class="space-y-4">
+            <!-- Selección de cantidad / pack -->
+            <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">1. Elige tu oferta</label>
+                <div class="grid grid-cols-2 gap-3">
+                    <label class="cursor-pointer">
+                        <input type="radio" name="pack" value="1 Perro Robot (Plata)" checked class="peer sr-only">
+                        <div class="rounded-xl border-2 border-slate-700 bg-slate-900/90 p-3 text-center peer-checked:border-amber-400 peer-checked:bg-amber-400/10 transition">
+                            <span class="block text-sm font-extrabold text-white">1× Perro Robot</span>
+                            <span class="block text-[11px] text-emerald-400 font-semibold">Envío Gratis 24-48h</span>
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="pack" value="2 Perros Robot (Pack Hermanos)" class="peer sr-only">
+                        <div class="rounded-xl border-2 border-slate-700 bg-slate-900/90 p-3 text-center peer-checked:border-amber-400 peer-checked:bg-amber-400/10 transition">
+                            <span class="block text-sm font-extrabold text-white">2× Pack Ahorro</span>
+                            <span class="block text-[11px] text-amber-400 font-semibold">🔥 Más vendido</span>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Campos de entrega -->
+            <div class="space-y-3">
+                <div>
+                    <label for="customer-name" class="block text-xs font-bold text-slate-300 mb-1">Nombre y Apellidos *</label>
+                    <input type="text" id="customer-name" required placeholder="Ej: Carlos García López" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-amber-400 focus:outline-none">
+                </div>
+
+                <div>
+                    <label for="customer-phone" class="block text-xs font-bold text-slate-300 mb-1">Teléfono (WhatsApp / Llamada entrega) *</label>
+                    <input type="tel" id="customer-phone" required placeholder="Ej: 612 345 678" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-amber-400 focus:outline-none">
+                </div>
+
+                <div>
+                    <label for="customer-address" class="block text-xs font-bold text-slate-300 mb-1">Dirección completa (Calle, número, piso) *</label>
+                    <input type="text" id="customer-address" required placeholder="Ej: Calle Gran Vía 24, 3º B" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-amber-400 focus:outline-none">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label for="customer-city" class="block text-xs font-bold text-slate-300 mb-1">Ciudad / Provincia *</label>
+                        <input type="text" id="customer-city" required placeholder="Ej: Madrid" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-amber-400 focus:outline-none">
+                    </div>
+                    <div>
+                        <label for="customer-zip" class="block text-xs font-bold text-slate-300 mb-1">Código Postal *</label>
+                        <input type="text" id="customer-zip" required placeholder="Ej: 28013" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-amber-400 focus:outline-none">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Resumen -->
+            <div class="rounded-2xl bg-slate-900/90 border border-slate-800 p-4 space-y-1.5 text-xs sm:text-sm">
+                <div class="flex justify-between text-slate-300">
+                    <span>Transporte Express España (24-48h):</span>
+                    <span class="font-bold text-emerald-400">GRATIS (0,00 €)</span>
+                </div>
+                <div class="flex justify-between text-slate-300">
+                    <span>Método de pago:</span>
+                    <span class="font-bold text-amber-400">Pago Contra Reembolso</span>
+                </div>
+            </div>
+
+            <button type="submit" class="w-full gradient-gold text-slate-950 font-black text-base sm:text-lg py-4 px-6 rounded-2xl shadow-xl hover:brightness-110 transition cursor-pointer">
+                CONFIRMAR PEDIDO CONTRA REEMBOLSO 👉
+            </button>
+
+            <div class="flex items-center justify-center gap-4 text-xs text-slate-400 pt-1">
+                <span>🔒 Compra 100% Segura</span>
+                <span>🚚 Entrega 24/48h</span>
+            </div>
+        </form>
+
+        <!-- Mensaje de confirmación y paso final -->
+        <div id="order-success-box" class="hidden rounded-2xl bg-emerald-500/15 border border-emerald-400/40 p-5 text-center space-y-3">
+            <p class="text-lg font-black text-emerald-300">✅ ¡Datos listos! Último paso en Todomanía:</p>
+            <p id="order-summary-text" class="text-xs sm:text-sm text-slate-200 leading-relaxed"></p>
+            <a id="youcan-direct-link" href="https://todomania-store.youcan.store/products/perro-inteligente-8-ruedas-stlnt-juguete-robotico" target="_blank" rel="noopener noreferrer" class="block w-full gradient-gold text-slate-950 font-black text-sm sm:text-base py-3.5 px-5 rounded-xl shadow-lg no-underline">
+                FINALIZAR EN TIENDA OFICIAL →
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="border-t border-slate-800/80 py-6 px-4 text-center text-xs text-slate-500">
+    <p>© 2026 Todomanía España. Todos los derechos reservados.</p>
+</footer>
+
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const YOUCAN_PRODUCT_URL = 'https://todomania-store.youcan.store/products/perro-inteligente-8-ruedas-stlnt-juguete-robotico';
+    const form = document.getElementById('cod-order-form');
+    const successBox = document.getElementById('order-success-box');
+    const summaryText = document.getElementById('order-summary-text');
+
+    if (form) {
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            const pack = form.querySelector('input[name="pack"]:checked')?.value || '1 Perro Robot (Plata)';
+            const name = document.getElementById('customer-name').value.trim();
+            const phone = document.getElementById('customer-phone').value.trim();
+            const address = document.getElementById('customer-address').value.trim();
+            const city = document.getElementById('customer-city').value.trim();
+            const zip = document.getElementById('customer-zip').value.trim();
+
+            summaryText.textContent = `Pedido de ${name} (${pack}) para ${address}, ${zip} ${city} - Tel: ${phone}. Pulsa el botón dorado de abajo para confirmar en nuestra tienda oficial:`;
+            form.classList.add('hidden');
+            successBox.classList.remove('hidden');
+
+            window.open(YOUCAN_PRODUCT_URL, '_blank', 'noopener,noreferrer');
+        });
+    }
+});
+</script>
+</body>
+</html>
+```
